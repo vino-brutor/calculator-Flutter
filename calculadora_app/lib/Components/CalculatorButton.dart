@@ -39,8 +39,6 @@ class CalculatorButton extends StatelessWidget {
           highlightColor: Colors.white.withValues(alpha: 0.1),
           child: Container(
             alignment: .center,
-            //usando box decoration que nos permite usar um circulo
-            decoration: BoxDecoration(shape: BoxShape.circle, color: bgColor),
             width: 90,
             height: 90,
             child: Text(text, style: TextStyle(color: textColor, fontSize: 40)),

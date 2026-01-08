@@ -114,6 +114,7 @@ class _CalculatorAppState extends State<CalculatorApp> {
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'Calculadora',
+      theme: .dark(), // deixa o celular no modo claro
       home: Scaffold(
         backgroundColor: Colors.black,
         body: Column(
